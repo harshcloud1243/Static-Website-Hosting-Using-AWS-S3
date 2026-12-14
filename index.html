@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My AWS S3 Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">☁ Cloud<span>Site</span></div>
+      <a href="#about">About</a>
+    </nav>
+    <main class="hero-content">
+      <p class="eyebrow">MY FIRST AWS PROJECT</p>
+      <h1>Welcome to My<br><span>Cloud Website</span></h1>
+      <p class="intro">This static website is hosted on Amazon S3.</p>
+      <a class="button" href="#about">Explore Project</a>
+    </main>
+  </header>
+
+  <section class="about" id="about">
+    <p class="eyebrow">PROJECT OVERVIEW</p>
+    <h2>Hosted with Amazon S3</h2>
+    <p>I created this website using HTML, CSS and JavaScript, then deployed it to an Amazon S3 bucket.</p>
+    <div class="features">
+      <article class="feature">
+        <div class="icon">🌐</div>
+        <h3>Static Hosting</h3>
+        <p>Website files are served from an S3 bucket.</p>
+      </article>
+      <article class="feature">
+        <div class="icon">⚡</div>
+        <h3>Simple Deployment</h3>
+        <p>Upload the website files to publish updates.</p>
+      </article>
+      <article class="feature">
+        <div class="icon">☁️</div>
+        <h3>Cloud Project</h3>
+        <p>A beginner-friendly AWS cloud deployment.</p>
+      </article>
+    </div>
+    <button class="button secondary" id="helloButton">Test JavaScript</button>
+    <p class="message" id="message" aria-live="polite"></p>
+  </section>
+
+  <footer>Built as a learning project · AWS S3 Static Website Hosting</footer>
+  <script src="script.js"></script>
+</body>
+</html>
